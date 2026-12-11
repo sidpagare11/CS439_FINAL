@@ -1,4 +1,3 @@
-
 CS439 Flight Delay Prediction
 
 This project uses real BTS flight data from January to June 2024. Python 3.13 was used for development and testing.
