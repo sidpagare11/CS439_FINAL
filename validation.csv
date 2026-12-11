@@ -1,0 +1,62 @@
+features,model,parameters,threshold,f1
+schedule,logistic,"LogisticRegression(C=0.1, max_iter=500, solver='liblinear')",0.2,0.388269944935331
+schedule,logistic,"LogisticRegression(C=0.1, max_iter=500, solver='liblinear')",0.3,0.07872968980797637
+schedule,logistic,"LogisticRegression(C=0.1, max_iter=500, solver='liblinear')",0.4,0.004767291531997415
+schedule,logistic,"LogisticRegression(C=0.1, max_iter=500, solver='liblinear')",0.5,0.0005679743600146051
+schedule,logistic,"LogisticRegression(C=0.1, max_iter=500, solver='liblinear')",0.6,0.0
+schedule,logistic,"LogisticRegression(C=1, max_iter=500, solver='liblinear')",0.2,0.3948827829594152
+schedule,logistic,"LogisticRegression(C=1, max_iter=500, solver='liblinear')",0.3,0.08139235382860507
+schedule,logistic,"LogisticRegression(C=1, max_iter=500, solver='liblinear')",0.4,0.004525252525252525
+schedule,logistic,"LogisticRegression(C=1, max_iter=500, solver='liblinear')",0.5,0.0005679743600146051
+schedule,logistic,"LogisticRegression(C=1, max_iter=500, solver='liblinear')",0.6,0.0
+schedule,tree,"DecisionTreeClassifier(max_depth=4, random_state=42)",0.2,0.40545481288478913
+schedule,tree,"DecisionTreeClassifier(max_depth=4, random_state=42)",0.3,0.007629296498554449
+schedule,tree,"DecisionTreeClassifier(max_depth=4, random_state=42)",0.4,0.0
+schedule,tree,"DecisionTreeClassifier(max_depth=4, random_state=42)",0.5,0.0
+schedule,tree,"DecisionTreeClassifier(max_depth=4, random_state=42)",0.6,0.0
+schedule,tree,"DecisionTreeClassifier(max_depth=6, random_state=42)",0.2,0.4398476351708814
+schedule,tree,"DecisionTreeClassifier(max_depth=6, random_state=42)",0.3,0.032055480639568486
+schedule,tree,"DecisionTreeClassifier(max_depth=6, random_state=42)",0.4,0.0024295432458697765
+schedule,tree,"DecisionTreeClassifier(max_depth=6, random_state=42)",0.5,0.0024295432458697765
+schedule,tree,"DecisionTreeClassifier(max_depth=6, random_state=42)",0.6,0.0
+schedule,forest,"RandomForestClassifier(max_depth=4, n_estimators=10, n_jobs=2, random_state=42)",0.2,0.36321583865297435
+schedule,forest,"RandomForestClassifier(max_depth=4, n_estimators=10, n_jobs=2, random_state=42)",0.3,0.0
+schedule,forest,"RandomForestClassifier(max_depth=4, n_estimators=10, n_jobs=2, random_state=42)",0.4,0.0
+schedule,forest,"RandomForestClassifier(max_depth=4, n_estimators=10, n_jobs=2, random_state=42)",0.5,0.0
+schedule,forest,"RandomForestClassifier(max_depth=4, n_estimators=10, n_jobs=2, random_state=42)",0.6,0.0
+schedule,forest,"RandomForestClassifier(max_depth=6, n_estimators=10, n_jobs=2, random_state=42)",0.2,0.4108375188860305
+schedule,forest,"RandomForestClassifier(max_depth=6, n_estimators=10, n_jobs=2, random_state=42)",0.3,0.000486677211339579
+schedule,forest,"RandomForestClassifier(max_depth=6, n_estimators=10, n_jobs=2, random_state=42)",0.4,0.0
+schedule,forest,"RandomForestClassifier(max_depth=6, n_estimators=10, n_jobs=2, random_state=42)",0.5,0.0
+schedule,forest,"RandomForestClassifier(max_depth=6, n_estimators=10, n_jobs=2, random_state=42)",0.6,0.0
+schedule,majority,DummyClassifier(strategy='most_frequent'),0.5,0.0
+enhanced,logistic,"LogisticRegression(C=0.1, max_iter=500, solver='liblinear')",0.2,0.49954012416647503
+enhanced,logistic,"LogisticRegression(C=0.1, max_iter=500, solver='liblinear')",0.3,0.3814008908054129
+enhanced,logistic,"LogisticRegression(C=0.1, max_iter=500, solver='liblinear')",0.4,0.216164317799952
+enhanced,logistic,"LogisticRegression(C=0.1, max_iter=500, solver='liblinear')",0.5,0.09791211276098591
+enhanced,logistic,"LogisticRegression(C=0.1, max_iter=500, solver='liblinear')",0.6,0.05257410296411857
+enhanced,logistic,"LogisticRegression(C=1, max_iter=500, solver='liblinear')",0.2,0.499271192942079
+enhanced,logistic,"LogisticRegression(C=1, max_iter=500, solver='liblinear')",0.3,0.3810690677000228
+enhanced,logistic,"LogisticRegression(C=1, max_iter=500, solver='liblinear')",0.4,0.21163911845730027
+enhanced,logistic,"LogisticRegression(C=1, max_iter=500, solver='liblinear')",0.5,0.09389174478379196
+enhanced,logistic,"LogisticRegression(C=1, max_iter=500, solver='liblinear')",0.6,0.05143615360599438
+enhanced,tree,"DecisionTreeClassifier(max_depth=4, random_state=42)",0.2,0.525776017810544
+enhanced,tree,"DecisionTreeClassifier(max_depth=4, random_state=42)",0.3,0.5030874539275286
+enhanced,tree,"DecisionTreeClassifier(max_depth=4, random_state=42)",0.4,0.479696642475076
+enhanced,tree,"DecisionTreeClassifier(max_depth=4, random_state=42)",0.5,0.3086047825268311
+enhanced,tree,"DecisionTreeClassifier(max_depth=4, random_state=42)",0.6,0.08868840552008869
+enhanced,tree,"DecisionTreeClassifier(max_depth=6, random_state=42)",0.2,0.5330540594454418
+enhanced,tree,"DecisionTreeClassifier(max_depth=6, random_state=42)",0.3,0.4903222600442269
+enhanced,tree,"DecisionTreeClassifier(max_depth=6, random_state=42)",0.4,0.4596710630024697
+enhanced,tree,"DecisionTreeClassifier(max_depth=6, random_state=42)",0.5,0.2672161659133209
+enhanced,tree,"DecisionTreeClassifier(max_depth=6, random_state=42)",0.6,0.1417480035492458
+enhanced,forest,"RandomForestClassifier(max_depth=4, n_estimators=10, n_jobs=2, random_state=42)",0.2,0.40788046158398267
+enhanced,forest,"RandomForestClassifier(max_depth=4, n_estimators=10, n_jobs=2, random_state=42)",0.3,0.2719221975332496
+enhanced,forest,"RandomForestClassifier(max_depth=4, n_estimators=10, n_jobs=2, random_state=42)",0.4,0.0004057618178129438
+enhanced,forest,"RandomForestClassifier(max_depth=4, n_estimators=10, n_jobs=2, random_state=42)",0.5,0.0
+enhanced,forest,"RandomForestClassifier(max_depth=4, n_estimators=10, n_jobs=2, random_state=42)",0.6,0.0
+enhanced,forest,"RandomForestClassifier(max_depth=6, n_estimators=10, n_jobs=2, random_state=42)",0.2,0.4257670428051851
+enhanced,forest,"RandomForestClassifier(max_depth=6, n_estimators=10, n_jobs=2, random_state=42)",0.3,0.18308032114433967
+enhanced,forest,"RandomForestClassifier(max_depth=6, n_estimators=10, n_jobs=2, random_state=42)",0.4,0.0059047156838954945
+enhanced,forest,"RandomForestClassifier(max_depth=6, n_estimators=10, n_jobs=2, random_state=42)",0.5,0.0008925311371658079
+enhanced,forest,"RandomForestClassifier(max_depth=6, n_estimators=10, n_jobs=2, random_state=42)",0.6,0.0
